@@ -758,11 +758,18 @@
     };
 
     const BANK = [
+      // ==========================================
+      // A. 온도 상승 (temp_up: 1 ~ 12)
+      // ==========================================
       {
         id: 1, cat: 'temp_up',
         text: [
           '찌그러진 탁구공을 뜨거운 물에 넣었더니 다시 둥글게 펴졌어요.',
           'Помятый мячик для пинг-понга положили в горячую воду, и он снова выпрямился.'
+        ],
+        stage3: [
+          '찌그러진 탁구공을 뜨거운 물에 넣어 공 속 기체의 온도가 높아졌어요.',
+          'Помятый мячик для пинг-понга положили в горячую воду, и температура газа внутри повысилась.'
         ],
         explain: [
           '뜨거운 물 때문에 탁구공 속 기체의 온도가 높아져 부피가 늘어났어요.',
@@ -775,6 +782,10 @@
           '고무풍선을 씌운 삼각플라스크를 따뜻한 물에 담갔더니 풍선이 부풀어 올랐어요.',
           'Колбу с надетым воздушным шариком опустили в тёплую воду, и шарик надулся.'
         ],
+        stage3: [
+          '고무풍선을 씌운 삼각플라스크를 따뜻한 물에 담가 플라스크 속 기체의 온도가 높아졌어요.',
+          'Колбу с надетым шариком опустили в тёплую воду, и температура газа в колбе повысилась.'
+        ],
         explain: [
           '따뜻한 물에 의해 플라스크 안 공기의 온도가 높아지면서 부피가 커졌어요.',
           'От тёплой воды температура воздуха в колбе повысилась, и его объём увеличился.'
@@ -786,16 +797,163 @@
           '여름철 한낮에 햇빛을 오래 받은 과자 봉지가 빵빵해졌어요.',
           'Пачка чипсов, долго лежавшая на жарком летнем солнце, сильно надулась.'
         ],
+        stage3: [
+          '여름철 한낮에 햇빛을 오래 받아 과자 봉지 속 기체의 온도가 높아졌어요.',
+          'Пачка чипсов долго лежала на жарком летнем солнце, и температура газа внутри повысилась.'
+        ],
         explain: [
           '햇빛으로 봉지 속 질소 기체의 온도가 높아져 부피가 늘어났기 때문이에요.',
           'На солнце температура газа внутри пачки повысилась, поэтому его объём увеличился.'
         ]
       },
       {
-        id: 4, cat: 'temp_down',
+        id: 4, cat: 'temp_up',
+        text: [
+          '물방울로 막은 유리관이 꽂힌 플라스크를 따뜻한 두 손으로 감쌌더니 물방울이 위로 올라갔어요.',
+          'Колбу со стеклянной трубкой, перекрытой каплей воды, обхватили тёплыми ладонями, и капля поднялась вверх.'
+        ],
+        stage3: [
+          '유리관이 꽂힌 플라스크를 따뜻한 두 손으로 감싸 플라스크 속 기체의 온도가 높아졌어요.',
+          'Колбу со стеклянной трубкой обхватили тёплыми ладонями, и температура газа внутри повысилась.'
+        ],
+        explain: [
+          '손의 따뜻함 때문에 플라스크 속 기체의 온도가 높아져 부피가 늘어나며 물방울을 밀어 올렸어요.',
+          'От тепла рук температура газа в колбе повысилась, его объём увеличился и вытолкнул каплю вверх.'
+        ]
+      },
+      {
+        id: 5, cat: 'temp_up',
+        text: [
+          '물을 묻힌 빈 유리병 입구에 동전을 올려놓고 따뜻한 손으로 병을 감쌌더니 동전이 들썩거렸어요.',
+          'На влажное горлышко пустой бутылки положили монетку и обхватили бутылку тёплыми руками — монетка начала подпрыгивать.'
+        ],
+        stage3: [
+          '동전을 올려놓은 빈 유리병을 따뜻한 두 손으로 감싸 병 속 기체의 온도가 높아졌어요.',
+          'Пустую бутылку с монеткой на горлышке обхватили тёплыми руками, и температура газа внутри повысилась.'
+        ],
+        explain: [
+          '따뜻한 손으로 감싸 병 속 공기의 온도가 높아지면서 부피가 늘어나 동전을 밀어 올렸어요.',
+          'От тепла ладоней температура воздуха в бутылке повысилась, его объём увеличился и приподнял монетку.'
+        ]
+      },
+      {
+        id: 6, cat: 'temp_up',
+        text: [
+          '입구에 비눗방울 막을 씌운 플라스틱병을 따뜻한 물에 넣었더니 비눗방울이 볼록하게 올라왔어요.',
+          'Пластиковую бутылку с мыльной плёнкой на горлышке поставили в тёплую воду, и выдулся мыльный пузырь.'
+        ],
+        stage3: [
+          '비눗방울 막을 씌운 플라스틱병을 따뜻한 물에 넣어 병 속 기체의 온도가 높아졌어요.',
+          'Пластиковую бутылку с мыльной плёнкой поставили в тёплую воду, и температура газа внутри повысилась.'
+        ],
+        explain: [
+          '따뜻한 물 때문에 병 속 기체의 온도가 높아져 부피가 늘어나면서 비눗방울이 부풀었어요.',
+          'В тёплой воде температура газа в бутылке повысилась, и его объём увеличился, выдув пузырь.'
+        ]
+      },
+      {
+        id: 7, cat: 'temp_up',
+        text: [
+          '공기가 든 주사기 입구를 막고 따뜻한 물에 넣었더니 피스톤이 바깥으로 밀려 나왔어요.',
+          'Шприц с воздухом и закрытым носиком опустили в тёплую воду, и поршень выдвинулся наружу.'
+        ],
+        stage3: [
+          '공기가 든 막힌 주사기를 따뜻한 물에 넣어 주사기 속 기체의 온도가 높아졌어요.',
+          'Закрытый шприц с воздухом опустили в тёплую воду, и температура газа внутри повысилась.'
+        ],
+        explain: [
+          '따뜻한 물 속에서 주사기 안 공기의 온도가 높아져 부피가 늘어났기 때문이에요.',
+          'В тёплой воде температура воздуха внутри шприца повысилась, поэтому его объём увеличился.'
+        ]
+      },
+      {
+        id: 8, cat: 'temp_up',
+        text: [
+          '열기구 아래쪽 버너로 불을 피워 풍선 안의 공기를 데웠더니 열기구 풍선이 팽팽하게 부풀었어요.',
+          'Горелкой подогрели воздух внутри купола воздушного шара, и купол туго раздулся.'
+        ],
+        stage3: [
+          '열기구 버너로 불을 피워 공기를 데웠더니 열기구 속 기체의 온도가 높아졌어요.',
+          'Горелкой нагрели воздух внутри воздушного шара, и температура газа повысилась.'
+        ],
+        explain: [
+          '버너의 불로 열기구 속 공기의 온도가 높아지면서 기체의 부피가 크게 늘어났어요.',
+          'От пламени горелки температура воздуха в шаре повысилась, и объём газа увеличился.'
+        ]
+      },
+      {
+        id: 9, cat: 'temp_up',
+        text: [
+          '약간 말랑하던 비치볼을 뜨거운 여름 모래사장에 두었더니 공이 아주 단단하고 빵빵해졌어요.',
+          'Слегка мягкий пляжный мяч оставили на горячем летнем песке, и он стал очень упругим.'
+        ],
+        stage3: [
+          '비치볼을 뜨거운 여름 모래사장에 두어 공 속 기체의 온도가 높아졌어요.',
+          'Пляжный мяч оставили на горячем летнем песке, и температура газа внутри него повысилась.'
+        ],
+        explain: [
+          '뜨거운 모래와 햇볕 때문에 비치볼 속 기체의 온도가 높아져 부피가 늘어났어요.',
+          'На горячем песке температура газа внутри мяча повысилась, и его объём увеличился.'
+        ]
+      },
+      {
+        id: 10, cat: 'temp_up',
+        text: [
+          '살짝 눌려 있던 뚜껑 닫힌 빈 페트병을 따뜻한 물에 담갔더니 팽팽하게 펴졌어요.',
+          'Слегка смятую закрытую пустую пластиковую бутылку опустили в тёплую воду, и она расправилась.'
+        ],
+        stage3: [
+          '뚜껑을 닫은 빈 페트병을 따뜻한 물에 담가 병 속 기체의 온도가 높아졌어요.',
+          'Закрытую пустую пластиковую бутылку опустили в тёплую воду, и температура газа внутри повысилась.'
+        ],
+        explain: [
+          '따뜻한 물로 인해 페트병 안 공기의 온도가 높아지면서 부피가 늘어났어요.',
+          'Из-за тёплой воды температура воздуха в бутылке повысилась, и его объём увеличился.'
+        ]
+      },
+      {
+        id: 11, cat: 'temp_up',
+        text: [
+          '추운 겨울 베란다에 두어 말랑해졌던 고무공을 따뜻한 거실에 가져왔더니 다시 탱탱해졌어요.',
+          'Резиновый мяч, ставший мягким на холодном балконе, занесли в тёплую комнату, и он снова стал упругим.'
+        ],
+        stage3: [
+          '추운 베란다에 있던 고무공을 따뜻한 거실로 가져와 공 속 기체의 온도가 높아졌어요.',
+          'Резиновый мяч занесли с холодного балкона в тёплую комнату, и температура газа внутри повысилась.'
+        ],
+        explain: [
+          '따뜻한 실내에서 고무공 속 기체의 온도가 높아져 부피가 다시 늘어났기 때문이에요.',
+          'В тёплой комнате температура газа внутри мяча повысилась, поэтому его объём снова увеличился.'
+        ]
+      },
+      {
+        id: 12, cat: 'temp_up',
+        text: [
+          '무더운 여름날 뜨겁게 달궈진 도로를 한참 달린 자동차 타이어가 출발 전보다 더 팽팽해졌어요.',
+          'В жаркий летний день после долгой езды по раскалённому асфальту шины автомобиля стали более тугими.'
+        ],
+        stage3: [
+          '무더운 여름날 뜨겁게 달궈진 도로를 달려 타이어 속 기체의 온도가 높아졌어요.',
+          'После езды по раскалённой летней дороге температура газа внутри шин повысилась.'
+        ],
+        explain: [
+          '뜨거운 도로와 마찰 열 때문에 타이어 속 기체의 온도가 높아져 부피가 늘어나려 하기 때문이에요.',
+          'Из-за раскалённого асфальта температура газа в шинах повысилась, и его объём увеличился.'
+        ]
+      },
+
+      // ==========================================
+      // B. 온도 하강 (temp_down: 13 ~ 24)
+      // ==========================================
+      {
+        id: 13, cat: 'temp_down',
         text: [
           '빵빵하게 분 고무풍선을 얼음물 속에 넣었더니 풍선이 쪼그라들었어요.',
           'Надутый воздушный шарик поместили в ледяную воду, и он сдулся.'
+        ],
+        stage3: [
+          '빵빵하게 분 고무풍선을 얼음물 속에 넣어 풍선 속 기체의 온도가 낮아졌어요.',
+          'Надутый воздушный шарик поместили в ледяную воду, и температура газа внутри понизилась.'
         ],
         explain: [
           '얼음물 때문에 풍선 속 공기의 온도가 낮아지면서 부피가 줄어들었어요.',
@@ -803,10 +961,14 @@
         ]
       },
       {
-        id: 5, cat: 'temp_down',
+        id: 14, cat: 'temp_down',
         text: [
-          '겨울철 추운 바깥에 세워 둔 자동차 타이어의 공기압이 낮아 보여요.',
-          'Зимой на сильном морозе шины припаркованного автомобиля выглядят приспущенными.'
+          '겨울철 추운 바깥에 세워 둔 자동차 타이어가 평소보다 납작해 보여요.',
+          'Зимой на сильном морозе шины припаркованного автомобиля выглядят более плоскими, чем обычно.'
+        ],
+        stage3: [
+          '겨울철 추운 바깥에 자동차를 세워 두어 타이어 속 기체의 온도가 낮아졌어요.',
+          'Автомобиль оставили зимой на морозе, и температура газа внутри шин понизилась.'
         ],
         explain: [
           '추운 날씨로 타이어 속 기체의 온도가 낮아져 부피가 줄어들었기 때문이에요.',
@@ -814,10 +976,14 @@
         ]
       },
       {
-        id: 6, cat: 'temp_down',
+        id: 15, cat: 'temp_down',
         text: [
-          '따뜻한 방에 있던 페트병을 냉장고에 넣었더니 병이 찌그러졌어요.',
-          'Пластиковую бутылку из тёплой комнаты убрали в холодильник, и она сжалась.'
+          '따뜻한 방에서 뚜껑을 닫은 빈 페트병을 냉장고에 넣었더니 병이 찌그러졌어요.',
+          'Закрытую в тёплой комнате пустую пластиковую бутылку убрали в холодильник, и она сжалась.'
+        ],
+        stage3: [
+          '뚜껑을 닫은 빈 페트병을 차가운 냉장고에 넣어 병 속 기체의 온도가 낮아졌어요.',
+          'Закрытую пустую бутылку убрали в холодный холодильник, и температура газа внутри понизилась.'
         ],
         explain: [
           '냉장고 안의 찬 공기 때문에 병 속 기체의 온도가 낮아져 부피가 줄었어요.',
@@ -825,10 +991,153 @@
         ]
       },
       {
-        id: 7, cat: 'press_up',
+        id: 16, cat: 'temp_down',
         text: [
-          '공기가 든 주사기 입구를 손가락으로 막고 피스톤을 힘껏 눌렀어요.',
-          'Отверстие шприца с воздухом закрыли пальцем и сильно нажали на поршень.'
+          '고무풍선을 씌운 삼각플라스크를 얼음물에 담갔더니 풍선이 플라스크 안쪽으로 빨려 들어갔어요.',
+          'Колбу с надетым шариком поставили в ледяную воду, и шарик втянулся внутрь колбы.'
+        ],
+        stage3: [
+          '고무풍선을 씌운 삼각플라스크를 얼음물에 담가 플라스크 속 기체의 온도가 낮아졌어요.',
+          'Колбу с надетым шариком поставили в ледяную воду, и температура газа в колбе понизилась.'
+        ],
+        explain: [
+          '얼음물로 인해 플라스크 속 공기의 온도가 낮아져 부피가 줄어들면서 풍선이 안으로 들어갔어요.',
+          'В ледяной воде температура воздуха в колбе понизилась, его объём уменьшился, и шарик втянулся внутрь.'
+        ]
+      },
+      {
+        id: 17, cat: 'temp_down',
+        text: [
+          '입구에 비눗방울 막을 씌운 빈 병을 얼음물에 넣었더니 막이 병 안쪽으로 오목하게 들어갔어요.',
+          'Пустую бутылку с мыльной плёнкой на горлышке поставили в ледяную воду, и плёнка прогнулась внутрь.'
+        ],
+        stage3: [
+          '비눗방울 막을 씌운 빈 병을 얼음물에 넣어 병 속 기체의 온도가 낮아졌어요.',
+          'Пустую бутылку с мыльной плёнкой поставили в ледяную воду, и температура газа внутри понизилась.'
+        ],
+        explain: [
+          '얼음물에서 병 속 기체의 온도가 낮아져 부피가 줄어들었기 때문이에요.',
+          'В ледяной воде температура газа в бутылке понизилась, поэтому его объём уменьшился.'
+        ]
+      },
+      {
+        id: 18, cat: 'temp_down',
+        text: [
+          '물방울로 막은 유리관이 꽂힌 플라스크를 얼음물에 담갔더니 물방울이 아래로 내려갔어요.',
+          'Колбу со стеклянной трубкой, перекрытой каплей воды, опустили в ледяную воду, и капля опустилась вниз.'
+        ],
+        stage3: [
+          '물방울이 든 유리관 플라스크를 얼음물에 담가 플라스크 속 기체의 온도가 낮아졌어요.',
+          'Колбу со стеклянной трубкой опустили в ледяную воду, и температура газа внутри понизилась.'
+        ],
+        explain: [
+          '얼음물 때문에 플라스크 속 기체의 온도가 낮아져 부피가 줄어들며 물방울이 내려갔어요.',
+          'От ледяной воды температура газа в колбе понизилась, его объём уменьшился, и капля опустилась.'
+        ]
+      },
+      {
+        id: 19, cat: 'temp_down',
+        text: [
+          '공기가 든 주사기 입구를 막고 얼음물에 넣었더니 피스톤이 안쪽으로 끌려 들어갔어요.',
+          'Закрытый шприц с воздухом опустили в ледяную воду, и поршень втянулся внутрь.'
+        ],
+        stage3: [
+          '공기가 든 막힌 주사기를 얼음물에 넣어 주사기 속 기체의 온도가 낮아졌어요.',
+          'Закрытый шприц с воздухом опустили в ледяную воду, и температура газа внутри понизилась.'
+        ],
+        explain: [
+          '얼음물에 의해 주사기 안 공기의 온도가 낮아지면서 기체의 부피가 줄어들었어요.',
+          'В ледяной воде температура воздуха в шприце понизилась, и объём газа уменьшился.'
+        ]
+      },
+      {
+        id: 20, cat: 'temp_down',
+        text: [
+          '따뜻한 교실에서 탱탱하던 축구공을 추운 겨울 운동장으로 가지고 나갔더니 공이 말랑해졌어요.',
+          'Упругий футбольный мяч вынесли из тёплого класса на морозное школьное поле, и он стал мягче.'
+        ],
+        stage3: [
+          '따뜻한 교실에 있던 축구공을 추운 겨울 운동장으로 가져가 공 속 기체의 온도가 낮아졌어요.',
+          'Футбольный мяч вынесли из тёплого класса на зимний мороз, и температура газа внутри понизилась.'
+        ],
+        explain: [
+          '추운 바깥 날씨 때문에 축구공 속 공기의 온도가 낮아져 부피가 줄어들었어요.',
+          'На холодном воздухе температура газа внутри мяча понизилась, и его объём уменьшился.'
+        ]
+      },
+      {
+        id: 21, cat: 'temp_down',
+        text: [
+          '팽팽하던 과자 봉지를 차가운 냉장고에 한참 넣어 두었더니 봉지가 느슨해졌어요.',
+          'Тугую пачку чипсов надолго положили в холодный холодильник, и она стала менее надутой.'
+        ],
+        stage3: [
+          '과자 봉지를 차가운 냉장고에 넣어 두어 봉지 속 기체의 온도가 낮아졌어요.',
+          'Пачку чипсов положили в холодный холодильник, и температура газа внутри понизилась.'
+        ],
+        explain: [
+          '냉장고 속에서 과자 봉지 안 기체의 온도가 낮아져 부피가 줄어들었기 때문이에요.',
+          'В холодильнике температура газа внутри пачки понизилась, поэтому его объём уменьшился.'
+        ]
+      },
+      {
+        id: 22, cat: 'temp_down',
+        text: [
+          '따뜻한 물로 헹군 빈 페트병의 뚜껑을 바로 닫고 찬물에 넣었더니 병이 우그러들었어요.',
+          'Пустую бутылку ополоснули тёплой водой, сразу закрыли крышкой и опустили в холодную воду — бутылка смялась.'
+        ],
+        stage3: [
+          '따뜻했던 닫힌 빈 페트병을 찬물에 넣어 병 속 기체의 온도가 낮아졌어요.',
+          'Тёплую закрытую пустую бутылку опустили в холодную воду, и температура газа внутри понизилась.'
+        ],
+        explain: [
+          '찬물에 닿아 병 속 따뜻한 공기의 온도가 갑자기 낮아지면서 부피가 크게 줄어들었어요.',
+          'В холодной воде температура воздуха в бутылке резко понизилась, и его объём уменьшился.'
+        ]
+      },
+      {
+        id: 23, cat: 'temp_down',
+        text: [
+          '따뜻한 실내 파티장에서 크게 불었던 풍선을 추운 겨울 거리로 들고 나갔더니 크기가 작아졌어요.',
+          'Большой воздушный шар вынесли из тёплого зала на морозную зимнюю улицу, и он уменьшился в размере.'
+        ],
+        stage3: [
+          '따뜻한 실내에서 분 풍선을 추운 겨울 거리로 들고 나가 풍선 속 기체의 온도가 낮아졌어요.',
+          'Воздушный шар вынесли из тёплого помещения на зимнюю улицу, и температура газа внутри понизилась.'
+        ],
+        explain: [
+          '차가운 바깥 공기에 의해 풍선 속 기체의 온도가 낮아져 부피가 줄어들었어요.',
+          'На морозе температура газа внутри шара понизилась, и его объём уменьшился.'
+        ]
+      },
+      {
+        id: 24, cat: 'temp_down',
+        text: [
+          '따뜻한 음식을 담고 뚜껑을 덮어 둔 밀폐 용기가 식었더니 고무 뚜껑이 안쪽으로 오목하게 빨려 들어갔어요.',
+          'Контейнер с тёплой едой плотно закрыли, а когда он остыл, гибкая крышка втянулась внутрь.'
+        ],
+        stage3: [
+          '밀폐 용기가 식으면서 용기 안에 남아 있던 기체의 온도가 낮아졌어요.',
+          'Закрытый контейнер остыл, и температура оставшегося внутри газа понизилась.'
+        ],
+        explain: [
+          '용기가 식으면서 안쪽 공기의 온도가 낮아져 부피가 줄어들며 뚜껑을 안으로 당겼어요.',
+          'При остывании температура воздуха внутри контейнера понизилась, и его объём уменьшился.'
+        ]
+      },
+
+      // ==========================================
+      // C. 압력 상승 (press_up: 25 ~ 36)
+      // ==========================================
+      {
+        id: 25, cat: 'press_up',
+        text: [
+          '공기가 든 주사기 입구를 손가락으로 막고 피스톤을 힘껏 눌렀더니 안쪽 공기 공간이 좁아졌어요.',
+          'Отверстие шприца с воздухом закрыли пальцем и сильно нажали на поршень — пространство с воздухом сжалось.'
+        ],
+        stage3: [
+          '공기가 든 주사기 입구를 막고 피스톤을 힘껏 눌러 기체에 가하는 압력이 높아졌어요.',
+          'Отверстие шприца с воздухом закрыли и нажали на поршень, поэтому давление на газ повысилось.'
         ],
         explain: [
           '피스톤을 누르면 주사기 안 기체에 가해지는 압력이 높아져 부피가 줄어들어요.',
@@ -836,10 +1145,14 @@
         ]
       },
       {
-        id: 8, cat: 'press_up',
+        id: 26, cat: 'press_up',
         text: [
           '물속 깊은 곳으로 잠수부가 내려갈수록 내뿜는 공기 방울의 크기가 작아요.',
           'Чем глубже ныряет аквалангист, тем меньше размер пузырьков воздуха, которые он выдыхает.'
+        ],
+        stage3: [
+          '잠수부가 물속 깊은 곳으로 내려가 공기 방울을 누르는 압력이 높아졌어요.',
+          'Аквалангист опустился глубоко под воду, где давление воды на пузырьки воздуха повысилось.'
         ],
         explain: [
           '물속 깊이 들어갈수록 물이 누르는 압력이 높아져 공기 방울의 부피가 줄어들어요.',
@@ -847,10 +1160,14 @@
         ]
       },
       {
-        id: 9, cat: 'press_up',
+        id: 27, cat: 'press_up',
         text: [
           '바람이 들어간 풍선을 양손으로 꾹 눌렀더니 전체 크기가 작아졌어요.',
           'Надутый шарик сильно сжали обеими руками, и его общий размер уменьшился.'
+        ],
+        stage3: [
+          '바람이 들어간 풍선을 양손으로 꾹 눌러 풍선 속 기체에 가하는 압력이 높아졌어요.',
+          'Надутый шарик сильно сжали обеими руками, и давление на газ внутри повысилось.'
         ],
         explain: [
           '손으로 누르는 힘이 커져 풍선 속 기체의 압력이 높아지면서 부피가 줄었어요.',
@@ -858,10 +1175,153 @@
         ]
       },
       {
-        id: 10, cat: 'press_down',
+        id: 28, cat: 'press_up',
         text: [
-          '입구를 막은 주사기의 피스톤을 눌렀다가 손을 떼었더니 피스톤이 다시 밀려 나왔어요.',
-          'Поршень закрытого шприца нажали, а затем отпустили — поршень вернулся обратно.'
+          '작게 분 풍선을 주사기 안에 넣고 입구를 막은 뒤 피스톤을 밀었더니 풍선이 쪼그라들었어요.',
+          'Маленький надутый шарик поместили в шприц, закрыли отверстие и нажали на поршень — шарик сжался.'
+        ],
+        stage3: [
+          '작은 풍선이 든 주사기 입구를 막고 피스톤을 밀어 풍선에 가하는 압력이 높아졌어요.',
+          'В закрытом шприце с маленьким шариком нажали на поршень, и давление на шарик повысилось.'
+        ],
+        explain: [
+          '피스톤을 밀어 주사기 안의 압력이 높아지면서 풍선 속 기체의 부피가 줄어들었어요.',
+          'При нажатии на поршень давление внутри шприца повысилось, и объём газа в шарике уменьшился.'
+        ]
+      },
+      {
+        id: 29, cat: 'press_up',
+        text: [
+          '말랑한 마시멜로를 주사기에 넣고 입구를 막은 뒤 피스톤을 밀었더니 마시멜로가 작아졌어요.',
+          'Зефир маршмэллоу положили в шприц, закрыли носик и нажали на поршень — зефир сморщился и уменьшился.'
+        ],
+        stage3: [
+          '마시멜로가 든 주사기 입구를 막고 피스톤을 밀어 안쪽 기체에 가하는 압력이 높아졌어요.',
+          'В закрытом шприце с маршмэллоу нажали на поршень, и давление на газ внутри повысилось.'
+        ],
+        explain: [
+          '주사기 안 압력이 높아져 마시멜로 속에 들어 있던 작은 공기 주머니들의 부피가 줄어들었어요.',
+          'Давление в шприце повысилось, поэтому объём пузырьков воздуха внутри маршмэллоу уменьшился.'
+        ]
+      },
+      {
+        id: 30, cat: 'press_up',
+        text: [
+          '작은 풍선이 들어 있는 투명 밀폐 용기에 펌프로 공기를 더 밀어 넣었더니 풍선이 작아졌어요.',
+          'В герметичный сосуд с маленьким шариком насосом накачали ещё воздуха, и шарик уменьшился.'
+        ],
+        stage3: [
+          '작은 풍선이 든 밀폐 용기에 펌프로 공기를 더 밀어 넣어 풍선을 누르는 압력이 높아졌어요.',
+          'В закрытый сосуд с шариком накачали воздух насосом, и давление на шарик повысилось.'
+        ],
+        explain: [
+          '펌프로 공기를 넣으면 용기 안쪽이 풍선을 누르는 압력이 높아져 풍선의 부피가 줄어들어요.',
+          'При накачивании воздуха давление в сосуде повышается, и объём шарика уменьшается.'
+        ]
+      },
+      {
+        id: 31, cat: 'press_up',
+        text: [
+          '공기가 든 닫힌 빈 페트병을 잠수부가 깊은 바닷속으로 가지고 내려갔더니 병이 납작하게 찌그러졌어요.',
+          'Аквалангист опустил закрытую пустую пластиковую бутылку глубоко в море, и бутылку сплющило.'
+        ],
+        stage3: [
+          '닫힌 빈 페트병을 깊은 바닷속으로 가지고 내려가 병을 누르는 압력이 높아졌어요.',
+          'Закрытую пустую бутылку опустили глубоко в море, и давление воды на неё повысилось.'
+        ],
+        explain: [
+          '바닷속 깊이 내려갈수록 물이 병을 누르는 압력이 높아져 병 속 기체의 부피가 줄어들었어요.',
+          'На глубине давление морской воды повышается, поэтому объём газа внутри бутылки уменьшился.'
+        ]
+      },
+      {
+        id: 32, cat: 'press_up',
+        text: [
+          '높은 산 정상에서 뚜껑을 꼭 닫은 빈 페트병을 들고 땅 위 평지로 내려왔더니 병이 찌그러졌어요.',
+          'Пустую бутылку плотно закрыли на вершине высокой горы и спустились на равнину — бутылка сжалась.'
+        ],
+        stage3: [
+          '높은 산 정상에서 닫은 빈 페트병을 들고 평지로 내려와 바깥 공기가 누르는 압력이 높아졌어요.',
+          'С закрытой на вершине горы пустой бутылкой спустились вниз, где давление наружного воздуха выше.'
+        ],
+        explain: [
+          '산 아래로 내려오면 주변 공기가 누르는 압력이 산 위보다 높아져 병 속 기체의 부피가 줄어들어요.',
+          'Внизу на равнине давление воздуха выше, чем на горе, поэтому объём газа в бутылке уменьшается.'
+        ]
+      },
+      {
+        id: 33, cat: 'press_up',
+        text: [
+          '하늘 높이 날던 비행기가 착륙하려고 땅 가까이로 내려오자 부풀었던 과자 봉지가 다시 작아졌어요.',
+          'Когда летевший высоко самолёт пошёл на посадку, раздувшаяся пачка чипсов снова уменьшилась.'
+        ],
+        stage3: [
+          '높이 날던 비행기가 땅 가까이로 내려오면서 과자 봉지를 누르는 주변 압력이 높아졌어요.',
+          'Самолёт снизился для посадки, и давление окружающего воздуха на пачку чипсов повысилось.'
+        ],
+        explain: [
+          '비행기가 내려오면서 기내 공기가 누르는 압력이 높아져 과자 봉지 속 기체의 부피가 줄어들었어요.',
+          'При снижении самолёта давление воздуха в салоне повысилось, и объём газа в пачке уменьшился.'
+        ]
+      },
+      {
+        id: 34, cat: 'press_up',
+        text: [
+          '공기를 넣어 꽉 잠근 비닐 지퍼백을 두 손으로 힘껏 눌렀더니 안쪽 공기 공간이 살짝 줄어들었어요.',
+          'Плотно закрытый пакет с воздухом сильно сжали двумя руками, и объём внутри немного уменьшился.'
+        ],
+        stage3: [
+          '공기를 넣어 잠근 비닐 지퍼백을 두 손으로 힘껏 눌러 기체에 가하는 압력이 높아졌어요.',
+          'Закрытый пакет с воздухом сильно сжали руками, поэтому давление на газ внутри повысилось.'
+        ],
+        explain: [
+          '두 손으로 누르는 힘 때문에 지퍼백 속 기체에 가해지는 압력이 높아져 부피가 줄어들었어요.',
+          'Из-за сжатия руками давление на газ в пакете повысилось, и его объём уменьшился.'
+        ]
+      },
+      {
+        id: 35, cat: 'press_up',
+        text: [
+          '물이 가득 찬 페트병 옆면을 손으로 세게 눌렀더니 병 안에 떠 있던 스포이트 속 공기 방울이 작아졌어요.',
+          'Сильно сжали бока полной бутылки с водой, и пузырёк воздуха внутри плавающей пипетки уменьшился.'
+        ],
+        stage3: [
+          '물이 찬 페트병 옆면을 세게 눌러 스포이트 속 공기 방울에 전달되는 압력이 높아졌어요.',
+          'Бока бутылки с водой сильно сжали, и давление на воздух внутри пипетки повысилось.'
+        ],
+        explain: [
+          '페트병을 누르는 힘이 물을 통해 전달되어 스포이트 속 공기의 압력이 높아지고 부피가 줄어들었어요.',
+          'При сжатии бутылки давление через воду передалось на воздух в пипетке, и его объём уменьшился.'
+        ]
+      },
+      {
+        id: 36, cat: 'press_up',
+        text: [
+          '입구를 막고 똑바로 세워 둔 주사기의 피스톤 위에 두꺼운 책을 올려놓았더니 피스톤이 아래로 내려갔어요.',
+          'На поршень вертикально стоящего закрытого шприца положили тяжёлую книгу, и поршень опустился.'
+        ],
+        stage3: [
+          '입구를 막고 세워 둔 주사기 피스톤 위에 무거운 책을 올려놓아 기체에 가하는 압력이 높아졌어요.',
+          'На поршень закрытого шприца положили тяжёлую книгу, поэтому давление на газ внутри повысилось.'
+        ],
+        explain: [
+          '무거운 책이 누르는 힘 때문에 주사기 속 기체에 가해지는 압력이 높아져 부피가 줄어들었어요.',
+          'Под весом книги давление на газ в шприце повысилось, и его объём уменьшился.'
+        ]
+      },
+
+      // ==========================================
+      // D. 압력 하강 (press_down: 37 ~ 48)
+      // ==========================================
+      {
+        id: 37, cat: 'press_down',
+        text: [
+          '입구를 막은 주사기의 피스톤을 눌렀다가 손을 떼었더니 피스톤이 다시 바깥으로 밀려 나왔어요.',
+          'Поршень закрытого шприца нажали, а затем отпустили — поршень выдвинулся обратно.'
+        ],
+        stage3: [
+          '입구를 막고 누르던 주사기 피스톤에서 손을 떼어 기체에 가하는 압력이 낮아졌어요.',
+          'Сжатый поршень закрытого шприца отпустили, и давление на газ внутри понизилось.'
         ],
         explain: [
           '누르던 힘을 빼면 기체에 가해지는 압력이 낮아져 부피가 다시 늘어나요.',
@@ -869,10 +1329,14 @@
         ]
       },
       {
-        id: 11, cat: 'press_down',
+        id: 38, cat: 'press_down',
         text: [
           '하늘 높이 올라간 기상 관측용 풍선이 점점 커지다가 결국 터졌어요.',
           'Метеорологический зонд (шар), поднявшись высоко в небо, становился всё больше и лопнул.'
+        ],
+        stage3: [
+          '기상 관측용 풍선이 하늘 높이 올라가 주변 공기가 누르는 압력이 낮아졌어요.',
+          'Метеорологический шар поднялся высоко в небо, где давление окружающего воздуха понизилось.'
         ],
         explain: [
           '높은 하늘로 올라갈수록 주변 공기가 누르는 압력이 낮아져 풍선의 부피가 늘어나요.',
@@ -880,770 +1344,45 @@
         ]
       },
       {
-        id: 12, cat: 'press_down',
+        id: 39, cat: 'press_down',
         text: [
-          '감압 용기 속에 작은 풍선을 넣고 펌프로 공기를 빼냈더니 풍선이 커졌어요.',
-          'Маленький шарик поместили в вакуумную камеру и откачали воздух — шарик раздулся.'
+          '감압 용기 속에 작은 풍선을 넣고 펌프로 공기를 빼냈더니 풍선이 크게 부풀었어요.',
+          'Маленький шарик поместили в вакуумную камеру и откачали воздух — шарик сильно раздулся.'
+        ],
+        stage3: [
+          '감압 용기 속 공기를 펌프로 빼내어 작은 풍선을 누르는 압력이 낮아졌어요.',
+          'Из вакуумной камеры откачали воздух, и давление на маленький шарик внутри понизилось.'
         ],
         explain: [
           '용기 속 공기를 빼내어 풍선을 누르는 압력이 낮아지면서 부피가 늘어났어요.',
           'После откачки воздуха давление на шарик понизилось, и его объём увеличился.'
         ]
-      }
-    ];
-
-    // ==========================================
-    // 3. 게임 상태 및 핵심 로직
-    // ==========================================
-    const KEY = 'gas_detectives_bilingual_v2';
-    const PASS_SCORE = 100;
-    const PASS_ACCURACY = 0.8;
-
-    let state = loadState();
-    let shown = null, busy = false, dialog = null, dialogType = '', transition = null;
-    let feedbackPair = null, feedbackUntil = 0, feedbackTimer = null;
-
-    function freshState() {
-      return {
-        mode: 0,
-        unlocked: 0,
-        activity: 'practice',
-        points: 0,
-        bests: { gate60: [0, 0, 0, 0], marathon: 0, sprint120: 0 },
-        current: null,
-        review: false,
-        run: null,
-        savedMarathon: null
-      };
-    }
-
-    function loadState() {
-      try {
-        const parsed = JSON.parse(localStorage.getItem(KEY));
-        return parsed ? { ...freshState(), ...parsed } : freshState();
-      } catch (err) {
-        return freshState();
-      }
-    }
-
-    function save() {
-      if (state.run?.type === 'marathon') {
-        if (!state.run.ended) state.savedMarathon = { run: { ...state.run }, current: { ...state.current } };
-        else if (state.savedMarathon?.run.id === state.run.id) state.savedMarathon = null;
-      }
-      try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (err) {}
-    }
-
-    function nextQuestion() {
-      const prevId = state.current?.id;
-      const pool = BANK.filter(s => s.id !== prevId);
-      const picked = pool[Math.floor(Math.random() * pool.length)];
-      state.current = { id: picked.id, part: 0 };
-      state.review = false;
-    }
-
-    if (!state.current) nextQuestion();
-    if (state.run?.type === 'marathon' && !state.run.ended) {
-      state.savedMarathon = { run: { ...state.run }, current: { ...state.current } };
-      state.run = null;
-    }
-
-    // ==========================================
-    // 4. 강조 및 데이터 추출 헬퍼
-    // ==========================================
-    const $ = s => document.querySelector(s);
-
-    // Fixed HTML entity escaping syntax
-    const esc = s => String(s).replace(/[&<>"']/g, c => ({
-      '&': '&amp;',
-      '<': '&lt;',
-      '>': '&gt;',
-      '"': '&quot;',
-      "'": '&#39;'
-    }[c]));
-
-    function highlightWords(str) {
-      return esc(str).replace(/온도|압력|температура|Температура|давление|Давление/gi, word => {
-        const isTemp = /온도|темп/i.test(word);
-        return `<strong class="concept-word ${isTemp ? 'concept-temperature' : 'concept-pressure'}">${word}</strong>`;
-      });
-    }
-
-    function emphasizeBi(pair, left = false) {
-      return `<span class="bi ${left ? 'bi-left' : ''}"><span class="ko">${highlightWords(pair[0])}</span><span class="ru">${highlightWords(pair[1])}</span></span>`;
-    }
-
-    function getOptionPair(type, koVal) {
-      return T.options[type].find(pair => pair[0] === koVal) || [koVal, ''];
-    }
-
-    function getQuestionData(mode, scenario, part) {
-      const c = CONCEPTS[scenario.cat];
-      const qType = mode === 0 ? 'kind' : mode === 1 ? 'direction' : mode === 2 ? 'volume' : ['kind', 'direction', 'volume'][part];
-      const koAnswer = c[qType];
-      const options = T.options[qType];
-      const answerPair = getOptionPair(qType, koAnswer);
-      const promptPair = qType === 'direction'
-        ? T.prompts.direction(c.kind)
-        : T.prompts[qType];
-
-      return { type: qType, promptPair, options, answerPair, koAnswer };
-    }
-
-    // ==========================================
-    // 5. 피드백 & 타이머 유틸
-    // ==========================================
-    function clearFeedback() {
-      clearTimeout(feedbackTimer);
-      feedbackPair = null;
-      feedbackUntil = 0;
-      paintFeedback();
-    }
-
-    function paintFeedback() {
-      const box = $('#feedback');
-      if (!box) return;
-      const visible = !!feedbackPair && Date.now() < feedbackUntil;
-      box.classList.toggle('has-feedback', visible);
-      box.innerHTML = visible ? bi(feedbackPair[0], feedbackPair[1]) : '';
-    }
-
-    function keepFeedback(pair) {
-      clearTimeout(feedbackTimer);
-      feedbackPair = pair;
-      feedbackUntil = Date.now() + 2500;
-      paintFeedback();
-      feedbackTimer = setTimeout(() => {
-        if (Date.now() >= feedbackUntil) {
-          feedbackPair = null;
-          paintFeedback();
-        }
-      }, 2500);
-    }
-
-    function activeRun() {
-      return state.run && !state.run.ended;
-    }
-
-    function remainingMs() {
-      if (!state.run || state.run.deadline === null) return Infinity;
-      const now = state.run.reviewStartedAt || Date.now();
-      return Math.max(0, state.run.deadline - now);
-    }
-
-    function isExpired() {
-      return activeRun() && state.run.deadline !== null && remainingMs() <= 0;
-    }
-
-    function bestScore(type) {
-      return type === 'gate60' ? (state.bests.gate60[state.mode] || 0) : (state.bests[type] || 0);
-    }
-
-    function currentScoreValue() {
-      if (state.activity === 'practice') return state.points;
-      if (state.run?.type === state.activity) return state.run.score;
-      if (state.activity === 'marathon' && state.savedMarathon) return state.savedMarathon.run.score;
-      return bestScore(state.activity);
-    }
-
-    // ==========================================
-    // 6. 렌더링 엔진
-    // ==========================================
-    function renderHeader() {
-      const running = activeRun();
-      const types = state.mode === 3 ? ['practice', 'marathon', 'sprint120'] : ['practice', 'gate60'];
-      const scoreLbl = state.activity === 'practice' ? T.practiceTotal : T.challengeScore;
-
-      return `
-        <header class="header">
-          <div class="title">${bi(T.appTitle[0], T.appTitle[1], true)}</div>
-          <div class="score">
-            <div class="score-label">${bi(scoreLbl[0], scoreLbl[1], true)}</div>
-            <div class="score-num"><strong id="points">${currentScoreValue()}</strong><span>${T.pts[0]}</span></div>
-          </div>
-          ${running
-            ? (state.run.type === 'marathon'
-                ? `<button class="small-button" id="pause-marathon">${bi(T.pauseMarathon[0], T.pauseMarathon[1])}</button>`
-                : `<div class="timer" id="clock"></div><button class="small-button" id="quit">${bi(T.quit[0], T.quit[1])}</button>`)
-            : `<button class="lang-btn" id="toggle-ru">${showRu ? '🇷🇺 번역 숨기기' : '🇷🇺 번역 보기'}</button>
-               ${state.activity === 'practice' ? `<button class="small-button" id="help">${bi(T.help[0], T.help[1])}</button>` : ''}
-               <button class="small-button" id="reset">${bi(T.reset[0], T.reset[1])}</button>`
-          }
-        </header>
-        <nav class="modes">
-          ${T.modes.map((pair, i) => `
-            <button class="mode ${state.mode === i ? 'active' : ''}" data-mode="${i}" ${i > state.unlocked || running ? 'disabled' : ''} title="${i > state.unlocked ? T.lockedTip : pair[0]}">
-              ${bi(pair[0], pair[1])}
-              ${i > state.unlocked ? `<small>${T.locked[0]} · ${T.locked[1]}</small>` : ''}
-            </button>
-          `).join('')}
-        </nav>
-        <div class="activity-bar">
-          ${types.map(type => `
-            <button class="activity ${state.activity === type ? 'active' : ''}" data-activity="${type}" ${running ? 'disabled' : ''}>
-              ${bi(T.kinds[type][0], T.kinds[type][1])}
-            </button>
-          `).join('')}
-        </div>
-      `;
-    }
-
-    function renderQuestion() {
-      const scenario = BANK.find(s => s.id === state.current.id) || BANK[0];
-      const q = getQuestionData(state.mode, scenario, state.current.part);
-      shown = { scenario, q, mode: state.mode, part: state.current.part };
-
-      const c = CONCEPTS[scenario.cat];
-      const contextPair = state.mode === 3 ? T.wordProgress(state.current.part + 1) : null;
-      const textPair = state.mode === 2 ? T.stage3Text(c.kind, c.direction) : scenario.text;
-
-      const chainHtml = state.mode === 3 ? `
-        <div class="chain">
-          ${['kind', 'direction', 'volume'].map((k, i) => {
-            const pair = i < state.current.part ? getOptionPair(k, c[k]) : T.chainLabels[i];
-            return `
-              <span class="blank ${i < state.current.part ? 'filled' : i === state.current.part ? 'current' : ''}">
-                ${bi(pair[0], pair[1])}
-              </span>
-            `;
-          }).join('<span>›</span>')}
-        </div>
-      ` : '';
-
-      $('#app').innerHTML = renderHeader() + `
-        <section class="question-area">
-          <div class="feedback" id="feedback"></div>
-          ${contextPair ? `<div class="context">${bi(contextPair[0], contextPair[1])}</div>` : ''}
-          <h1 class="scenario">${emphasizeBi(textPair)}</h1>
-          ${chainHtml}
-          <div class="prompt">${emphasizeBi(q.promptPair)}</div>
-          <div class="answers">
-            ${q.options.map((pair, i) => `<button class="answer" data-answer="${i}">${bi(pair[0], pair[1])}</button>`).join('')}
-          </div>
-        </section>
-      `;
-      paintFeedback();
-      document.querySelectorAll('[data-answer]').forEach(b => b.onclick = () => handleAnswer(Number(b.dataset.answer)));
-    }
-
-    function renderLobby() {
-      clearFeedback();
-      const type = state.activity;
-      const saved = type === 'marathon' ? state.savedMarathon : null;
-      const infoPair = type === 'gate60'
-        ? T.lobbyInfo.gate60(PASS_SCORE, PASS_ACCURACY * 100)
-        : T.lobbyInfo[type];
-      const recLabel = saved ? T.savedRecord : T.bestRecord;
-      const savedDet = saved ? T.savedDetail(saved.run.completed, saved.current.part + 1) : null;
-      const startLbl = saved ? T.resumeBtn : T.startBtn(T.kinds[type]);
-
-      $('#app').innerHTML = renderHeader() + `
-        <section class="question-area lobby">
-          <div class="context">${bi(T.modes[state.mode][0], T.modes[state.mode][1])}</div>
-          <h1 class="lobby-title">${bi(T.kinds[type][0], T.kinds[type][1])}</h1>
-          <p class="lobby-info">${bi(infoPair[0], infoPair[1])}</p>
-          <div class="personal-best">
-            <span>${bi(recLabel[0], recLabel[1])}</span>
-            <strong>${saved ? saved.run.score : bestScore(type)}${T.pts[0]}</strong>
-            ${savedDet ? `<small>${bi(savedDet[0], savedDet[1])}</small>` : ''}
-          </div>
-          <div class="lobby-actions">
-            <button class="primary" id="start-run">${bi(startLbl[0], startLbl[1])}</button>
-            ${saved ? `<button class="small-button" id="new-marathon">${bi(T.restartBtn[0], T.restartBtn[1])}</button>` : ''}
-          </div>
-          ${state.run?.ended ? `<button class="small-button" id="show-result">${bi(T.lastResultBtn[0], T.lastResultBtn[1])}</button>` : ''}
-        </section>
-      `;
-
-      $('#start-run').onclick = saved ? resumeMarathon : startNewRun;
-      $('#new-marathon')?.addEventListener('click', confirmNewMarathon);
-      $('#show-result')?.addEventListener('click', showResult);
-    }
-
-    function bindHeaderEvents() {
-      $('#toggle-ru')?.addEventListener('click', () => {
-        showRu = !showRu;
-        try { localStorage.setItem('gas_detectives_show_ru', showRu); } catch (err) {}
-        document.body.classList.toggle('hide-ru', !showRu);
-        render();
-      });
-
-      document.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => {
-        if (busy || activeRun()) return;
-        clearFeedback();
-        state.mode = Number(b.dataset.mode);
-        state.activity = 'practice';
-        state.run = null;
-        nextQuestion();
-        save();
-        render();
-      });
-
-      document.querySelectorAll('[data-activity]').forEach(b => b.onclick = () => {
-        if (busy || activeRun()) return;
-        clearFeedback();
-        state.activity = b.dataset.activity;
-        state.run = null;
-        if (state.activity === 'practice') nextQuestion();
-        save();
-        render();
-      });
-
-      $('#help')?.addEventListener('click', showHelp);
-      $('#reset')?.addEventListener('click', showReset);
-      $('#pause-marathon')?.addEventListener('click', () => {
-        clearTimeout(transition);
-        busy = false;
-        save();
-        state.run = null;
-        clearFeedback();
-        render();
-      });
-      $('#quit')?.addEventListener('click', () => {
-        if (state.run?.type === 'gate60') {
-          openDialog(`
-            <h2>${bi(T.quitTitle[0], T.quitTitle[1])}</h2>
-            <p class="subtle">${bi(T.quitDesc[0], T.quitDesc[1])}</p>
-            <div class="dialog-actions">
-              <button class="small-button" id="keep-going">${bi(T.keepGoing[0], T.keepGoing[1])}</button>
-              <button class="primary" id="end-now">${bi(T.quit[0], T.quit[1])}</button>
-            </div>
-          `, 'quit');
-          $('#keep-going').onclick = closeDialog;
-          $('#end-now').onclick = () => { closeDialog(); finishChallenge('quit'); };
-        } else {
-          finishChallenge('quit');
-        }
-      });
-    }
-
-    function render() {
-      clearTimeout(transition);
-      busy = false;
-      if (state.activity === 'practice' || activeRun() || state.review) renderQuestion();
-      else renderLobby();
-      bindHeaderEvents();
-      save();
-      updateClock();
-      if (state.review) review();
-    }
-
-    // ==========================================
-    // 7. 도전 실행 및 채점 로직
-    // ==========================================
-    function startNewRun() {
-      const type = state.activity;
-      const duration = type === 'gate60' ? 60000 : type === 'sprint120' ? 120000 : null;
-      state.run = {
-        id: Date.now(),
-        type,
-        stage: state.mode,
-        score: 0,
-        correct: 0,
-        attempts: 0,
-        completed: 0,
-        reviewedThisSentence: false,
-        deadline: duration ? Date.now() + duration : null,
-        reviewStartedAt: null,
-        ended: false,
-        passed: false,
-        reason: null
-      };
-      nextQuestion();
-      save();
-      render();
-    }
-
-    function resumeMarathon() {
-      if (!state.savedMarathon) return;
-      state.run = { ...state.savedMarathon.run };
-      state.current = { ...state.savedMarathon.current };
-      state.savedMarathon = null;
-      save();
-      render();
-    }
-
-    function confirmNewMarathon() {
-      const desc = T.restartDesc(state.savedMarathon.run.score);
-      openDialog(`
-        <h2>${bi(T.restartTitle[0], T.restartTitle[1])}</h2>
-        <p class="subtle">${bi(desc[0], desc[1])}</p>
-        <div class="dialog-actions">
-          <button class="small-button" id="keep-m">${bi(T.resumeBtn[0], T.resumeBtn[1])}</button>
-          <button class="primary" id="new-m">${bi(T.startNew[0], T.startNew[1])}</button>
-        </div>
-      `, 'restart');
-      $('#keep-m').onclick = () => { closeDialog(); resumeMarathon(); };
-      $('#new-m').onclick = () => { closeDialog(); startNewRun(); };
-    }
-
-    function handleAnswer(idx) {
-      if (busy || dialog || !shown) return;
-      const isCorrect = shown.q.options[idx][0] === shown.q.answerPair[0];
-
-      if (state.activity === 'practice') {
-        if (!isCorrect) {
-          state.review = true;
-          save();
-          review();
-          return;
-        }
-        completePractice(false);
-        return;
-      }
-
-      if (!activeRun()) return;
-      const r = state.run;
-      r.attempts++;
-
-      if (!isCorrect) {
-        if (r.type === 'marathon') {
-          r.ended = true;
-          r.reason = 'wrong';
-          state.review = true;
-          r.reviewStartedAt = Date.now();
-          save();
-          updateClock();
-          review();
-          return;
-        }
-        r.reviewedThisSentence = true;
-        r.reviewStartedAt = Date.now();
-        state.review = true;
-        save();
-        updateClock();
-        review();
-        return;
-      }
-
-      r.correct++;
-      let gain = 0;
-      if (state.mode === 3) {
-        if (state.current.part < 2) {
-          state.current.part++;
-        } else {
-          gain = r.reviewedThisSentence ? 3 : 30;
-          r.score += gain;
-          r.completed++;
-          r.reviewedThisSentence = false;
-          nextQuestion();
-        }
-      } else {
-        gain = r.reviewedThisSentence ? 3 : 10;
-        r.score += gain;
-        r.completed++;
-        r.reviewedThisSentence = false;
-        nextQuestion();
-      }
-      save();
-      showSuccessAnimation(gain, false);
-    }
-
-    function completePractice(reviewed) {
-      let gain = 0;
-      if (state.mode === 3) {
-        if (state.current.part < 2) {
-          state.current.part++;
-        } else {
-          gain = reviewed ? 3 : 10;
-          state.points += gain;
-          nextQuestion();
-        }
-      } else {
-        gain = reviewed ? 2 : 5;
-        state.points += gain;
-        nextQuestion();
-      }
-      save();
-      showSuccessAnimation(gain, reviewed);
-    }
-
-    function showSuccessAnimation(gain, reviewed) {
-      busy = true;
-      document.querySelectorAll('[data-answer],.mode,.activity,#help,#reset,#toggle-ru').forEach(b => b.disabled = true);
-      document.querySelectorAll('[data-answer]').forEach(b => {
-        const idx = Number(b.dataset.answer);
-        b.classList.toggle('correct', shown.q.options[idx][0] === shown.q.answerPair[0]);
-      });
-
-      if (shown.mode === 3) {
-        const c = CONCEPTS[shown.scenario.cat];
-        document.querySelectorAll('.blank').forEach((b, i) => {
-          if (i <= shown.part) {
-            const k = ['kind', 'direction', 'volume'][i];
-            const pair = getOptionPair(k, c[k]);
-            b.innerHTML = bi(pair[0], pair[1]);
-            b.className = 'blank filled';
-          }
-        });
-      }
-
-      $('#points').textContent = currentScoreValue();
-      let msgPair;
-      if (gain) {
-        const base = reviewed ? T.reviewDone : T.correct;
-        msgPair = [`${base[0]} +${gain}점`, `${base[1]} +${gain} б.`];
-      } else {
-        msgPair = reviewed ? T.reviewDone : T.connected(shown.part + 1);
-      }
-      keepFeedback(msgPair);
-
-      clearTimeout(transition);
-      transition = setTimeout(() => {
-        if (isExpired()) finishChallenge('time');
-        else render();
-      }, state.activity === 'practice' ? 600 : 250);
-    }
-
-    function updateClock() {
-      const clock = $('#clock');
-      if (clock && state.run) {
-        if (state.run.ended) {
-          clock.innerHTML = bi(T.runEnded[0], T.runEnded[1]);
-          return;
-        }
-        if (state.run.deadline !== null) {
-          const ms = remainingMs();
-          const sec = Math.ceil(ms / 1000);
-          clock.textContent = `${sec}초 / ${sec}с`;
-          clock.classList.toggle('urgent', ms <= 10000);
-          clock.classList.toggle('paused', state.run.reviewStartedAt !== null);
-        }
-      }
-      if (isExpired()) finishChallenge('time');
-    }
-
-    function finishChallenge(reason) {
-      const r = state.run;
-      if (!r) return;
-      clearTimeout(transition);
-      busy = false;
-      if (!r.ended) {
-        r.ended = true;
-        r.reason = reason;
-      }
-
-      if (r.type === 'gate60') {
-        const acc = r.attempts > 0 ? r.correct / r.attempts : 0;
-        r.accuracy = acc;
-        r.passed = reason === 'time' && r.score >= PASS_SCORE && acc >= PASS_ACCURACY;
-        if (r.score > (state.bests.gate60[r.stage] || 0)) state.bests.gate60[r.stage] = r.score;
-        if (r.passed && r.stage + 1 > state.unlocked && r.stage + 1 < 4) {
-          state.unlocked = r.stage + 1;
-        }
-      } else {
-        if (r.score > (state.bests[r.type] || 0)) state.bests[r.type] = r.score;
-      }
-
-      save();
-      if (state.review) {
-        updateClock();
-        return;
-      }
-      closeDialog();
-      render();
-      showResult();
-    }
-
-    // ==========================================
-    // 8. 모달 팝업 (복습, 결과, 도움말, 초기화)
-    // ==========================================
-    function openDialog(html, type) {
-      clearFeedback();
-      dialog?.remove();
-      dialogType = type;
-      dialog = document.createElement('div');
-      dialog.className = 'backdrop';
-      dialog.innerHTML = `<section class="dialog">${html}</section>`;
-      document.body.append(dialog);
-    }
-
-    function closeDialog() {
-      dialog?.remove();
-      dialog = null;
-      dialogType = '';
-    }
-
-    function review() {
-      const { scenario, q } = shown;
-      const c = CONCEPTS[scenario.cat];
-      const expPair = q.type === 'volume'
-        ? [`${scenario.explain[0]} ${c.sentence[0]}`, `${scenario.explain[1]} ${c.sentence[1]}`]
-        : scenario.explain;
-      const notePair = state.run?.ended ? T.reviewNoteEnded : T.reviewNoteActive;
-
-      openDialog(`
-        <h2>${bi(T.reviewTitle[0], T.reviewTitle[1])}</h2>
-        <div class="review-reading">
-          <div class="review-scenario">${bi(scenario.text[0], scenario.text[1], true)}</div>
-          <div class="explanation">
-            <div>${emphasizeBi(expPair, true)}</div>
-            <strong>${emphasizeBi(c.sentence, true)}</strong>
-          </div>
-        </div>
-        <div class="prompt">${emphasizeBi(q.promptPair)}</div>
-        <div class="review-answers">
-          ${q.options.map((pair, i) => `<button class="review-answer" data-review="${i}">${bi(pair[0], pair[1])}</button>`).join('')}
-        </div>
-        <div class="review-note" id="review-note">${bi(notePair[0], notePair[1])}</div>
-      `, 'review');
-
-      document.querySelectorAll('[data-review]').forEach(b => b.onclick = () => {
-        const i = Number(b.dataset.review);
-        if (q.options[i][0] !== q.answerPair[0]) {
-          b.classList.add('wrong');
-          const wrongMsg = T.reviewWrong(q.answerPair);
-          $('#review-note').innerHTML = bi(wrongMsg[0], wrongMsg[1]);
-          return;
-        }
-        state.review = false;
-        closeDialog();
-
-        if (state.activity === 'practice') {
-          completePractice(true);
-        } else {
-          const r = state.run;
-          if (r.reviewStartedAt && r.deadline !== null) {
-            r.deadline += (Date.now() - r.reviewStartedAt);
-            r.reviewStartedAt = null;
-          }
-          if (r.ended) {
-            finishChallenge(r.reason || 'wrong');
-          } else {
-            r.correct++;
-            let gain = 0;
-            if (state.mode === 3) {
-              if (state.current.part < 2) state.current.part++;
-              else {
-                gain = 3;
-                r.score += gain;
-                r.completed++;
-                r.reviewedThisSentence = false;
-                nextQuestion();
-              }
-            } else {
-              gain = 3;
-              r.score += gain;
-              r.completed++;
-              r.reviewedThisSentence = false;
-              nextQuestion();
-            }
-            save();
-            showSuccessAnimation(gain, true);
-          }
-        }
-      });
-    }
-
-    function showResult() {
-      const r = state.run;
-      if (!r?.ended) return;
-
-      const titlePair = r.type === 'gate60'
-        ? (r.passed ? T.resultTitle.passed : T.resultTitle.failed)
-        : r.type === 'marathon' ? T.resultTitle.marathon
-        : r.reason === 'quit' ? T.resultTitle.quit : T.resultTitle.sprint120;
-
-      const detailsPair = r.type === 'gate60'
-        ? T.resultDetailGate(r.correct, r.attempts, Math.round((r.accuracy || 0) * 100))
-        : T.resultDetailChain(r.completed);
-
-      const subPair = r.type === 'gate60'
-        ? (r.passed ? T.resultSubGatePass(T.modes[r.stage + 1]) : T.resultSubGateFail(PASS_SCORE, PASS_ACCURACY * 100, r.reason === 'quit'))
-        : r.type === 'marathon' ? T.resultSubMarathon : T.resultSubSprint;
-
-      const primaryBtnPair = r.passed ? T.nextStageBtn : T.retryBtn;
-
-      openDialog(`
-        <h2>${bi(titlePair[0], titlePair[1])}</h2>
-        <div class="result-score">${r.score}<span>${T.pts[0]}</span></div>
-        <div><strong>${bi(detailsPair[0], detailsPair[1])}</strong></div>
-        <div class="subtle">${bi(subPair[0], subPair[1])}</div>
-        <div class="dialog-actions">
-          <button class="small-button" id="back-practice">${bi(T.backPractice[0], T.backPractice[1])}</button>
-          <button class="primary" id="result-primary">${bi(primaryBtnPair[0], primaryBtnPair[1])}</button>
-        </div>
-      `, 'result');
-
-      $('#back-practice').onclick = () => {
-        closeDialog();
-        state.activity = 'practice';
-        state.run = null;
-        nextQuestion();
-        save();
-        render();
-      };
-      $('#result-primary').onclick = () => {
-        closeDialog();
-        if (r.passed) {
-          state.mode = r.stage + 1;
-          state.activity = 'practice';
-          state.run = null;
-          nextQuestion();
-        } else {
-          state.run = null;
-        }
-        save();
-        render();
-      };
-    }
-
-    function showHelp() {
-      openDialog(`
-        <h2>${bi(T.helpTitle[0], T.helpTitle[1])}</h2>
-        <div class="relations">
-          ${CATEGORIES.map(cat => `<div>• ${emphasizeBi(CONCEPTS[cat].sentence, true)}</div>`).join('')}
-        </div>
-        <div class="subtle">${bi(T.helpSub[0], T.helpSub[1])}</div>
-        <div class="dialog-actions">
-          <button class="primary" id="close-help">${bi(T.continueSolve[0], T.continueSolve[1])}</button>
-        </div>
-      `, 'help');
-      $('#close-help').onclick = closeDialog;
-    }
-
-    function showReset() {
-      openDialog(`
-        <h2>${bi(T.resetTitle[0], T.resetTitle[1])}</h2>
-        <div class="subtle">${bi(T.resetDesc[0], T.resetDesc[1])}</div>
-        <label for="reset-text" class="subtle">${bi(T.resetLabel[0], T.resetLabel[1])}</label>
-        <input id="reset-text" autocomplete="off" placeholder="초기화">
-        <div class="dialog-actions">
-          <button class="small-button" id="cancel-reset">${bi(T.cancelKeep[0], T.cancelKeep[1])}</button>
-          <button class="primary" id="confirm-reset" disabled>${bi(T.reset[0], T.reset[1])}</button>
-        </div>
-      `, 'reset');
-
-      $('#reset-text').oninput = e => {
-        $('#confirm-reset').disabled = e.target.value.trim() !== '초기화';
-      };
-      $('#cancel-reset').onclick = closeDialog;
-      $('#confirm-reset').onclick = () => {
-        try { localStorage.removeItem(KEY); } catch (err) {}
-        state = freshState();
-        nextQuestion();
-        closeDialog();
-        save();
-        render();
-      };
-    }
-
-    // Keyboard Shortcuts (1 & 2 keys)
-    document.addEventListener('keydown', e => {
-      if (e.target instanceof HTMLInputElement || busy) return;
-      if (e.key === '1' || e.key === '2') {
-        e.preventDefault();
-        const i = Number(e.key) - 1;
-        if (dialogType === 'review') document.querySelector(`[data-review="${i}"]`)?.click();
-        else if (!dialog) handleAnswer(i);
-      }
-    });
-
-    // Initialize Application
-    window.onload = function () {
-      setInterval(updateClock, 200);
-      render();
-    };
-  </script>
-</body>
-</html>
+      },
+      {
+        id: 40, cat: 'press_down',
+        text: [
+          '평지에서 산 과자 봉지를 가방에 넣어 높은 산 정상에 올라갔더니 봉지가 터질 듯 빵빵해졌어요.',
+          'Купленную внизу пачку чипсов подняли на вершину высокой горы, и она сильно раздулась.'
+        ],
+        stage3: [
+          '과자 봉지를 가지고 높은 산 정상에 올라가 바깥 공기가 누르는 압력이 낮아졌어요.',
+          'Пачку чипсов подняли на вершину высокой горы, где давление наружного воздуха понизилось.'
+        ],
+        explain: [
+          '높은 산 위에서는 주변 공기가 누르는 압력이 평지보다 낮아져 봉지 속 기체의 부피가 늘어나요.',
+          'Высоко в горах давление воздуха ниже, чем на равнине, поэтому объём газа в пачке увеличивается.'
+        ]
+      },
+      {
+        id: 41, cat: 'press_down',
+        text: [
+          '비행기가 하늘 높이 날아오르자 기내에 가지고 탄 과자 봉지와 요구르트 뚜껑이 볼록하게 부풀었어요.',
+          'Когда самолёт набрал большую высоту, пачка чипсов и крышка йогурта в салоне вздулись.'
+        ],
+        stage3: [
+          '비행기가 하늘 높이 올라가면서 과자 봉지와 용기를 누르는 주변 압력이 낮아졌어요.',
+          'Самолёт поднялся высоко в небо, и давление воздуха вокруг пачки и баночки йогурта понизилось.'
+        ],
+        explain: [
+          '높이 올라간 비행기 안은 땅 위보다 공기의 압력이 낮아져 포장 속 기체의 부피가 늘어났어요.',
+          'На большой
